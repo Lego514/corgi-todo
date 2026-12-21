@@ -1,0 +1,14 @@
+# 用 rustup 內附的 rust-lld 連結，不需要另外安裝 MinGW 或 Visual Studio。
+[build]
+target = "x86_64-pc-windows-gnullvm"
+
+[target.x86_64-pc-windows-gnullvm]
+linker = "rust-lld"
+rustflags = [
+  "-C", "linker-flavor=ld.lld",
+  "-C", "link-self-contained=yes",
+  # rustup 只附了少數幾個 Windows 匯入函式庫。其餘的（opengl32、gdi32、shell32…）
+  # 讓 lld 直接對 System32 裡的 DLL 連結；linklibs/ 裡是沒有用到任何符號的空函式庫。
+  "-C", "link-arg=-Llinklibs",
+  "-C", "link-arg=-LC:/Windows/System32",
+]

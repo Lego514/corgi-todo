@@ -1,0 +1,104 @@
+{
+  "today": {
+    "date": "2026-12-18",
+    "end": 1797656400000,
+    "generated": 1797631200000,
+    "version": "999",
+    "streak": 1,
+    "freezes": 1,
+    "makeup": "",
+    "practiced": true,
+    "coding": true,
+    "problems": 1,
+    "solo": 1,
+    "hint": 0,
+    "solution": 0,
+    "fail": 0,
+    "recalled": 0,
+    "cards": 0,
+    "explanations": 0,
+    "behavioral": 0,
+    "mocks": 0,
+    "reviews": [
+      {
+        "id": 1,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "url": "https://coach.legoli.dev/#/review?problem=1",
+        "premium": false,
+        "rewrite": true,
+        "overdue": 8,
+        "tag": "overdue"
+      }
+    ],
+    "due": 1,
+    "later": 0,
+    "done": 0,
+    "fresh": [
+      {
+        "id": 217,
+        "title": "Contains Duplicate",
+        "difficulty": "Easy",
+        "url": "https://coach.legoli.dev/#/practice/217",
+        "premium": false,
+        "rewrite": false,
+        "overdue": 0,
+        "tag": "next"
+      },
+      {
+        "id": 242,
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "url": "https://coach.legoli.dev/#/practice/242",
+        "premium": false,
+        "rewrite": false,
+        "overdue": 0,
+        "tag": "next"
+      }
+    ],
+    "started": 1,
+    "goal": 3,
+    "easier": false,
+    "interview": null,
+    "zone": "America/New_York"
+  },
+  "history": {
+    "cursor": "12",
+    "rows": [
+      {
+        "uid": "809d4468-aa52-428b-abe0-a83aa1e7501f",
+        "day": "2026-12-18",
+        "at": "2026-12-18T22:00:00.000Z",
+        "id": 49,
+        "title": "Group Anagrams",
+        "mode": "practice",
+        "coding": true,
+        "recalled": false,
+        "minutes": 14,
+        "rating": "solo",
+        "hints": 0,
+        "saw": false,
+        "stuck": [],
+        "counts": true
+      },
+      {
+        "uid": "74024b47-0513-44f4-9297-2d8e6c12c7ce",
+        "day": "2026-12-08",
+        "at": "2026-12-08T22:00:00.000Z",
+        "id": 1,
+        "title": "Two Sum",
+        "mode": "practice",
+        "coding": true,
+        "recalled": false,
+        "minutes": 15,
+        "rating": "hint",
+        "hints": 1,
+        "saw": false,
+        "stuck": [],
+        "counts": true
+      }
+    ],
+    "complete": true
+  },
+  "checked": 1797631200000
+}
